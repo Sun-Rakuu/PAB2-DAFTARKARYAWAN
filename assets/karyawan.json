@@ -1,0 +1,35 @@
+[
+  {
+    "nama": "Budi Setiawan",
+    "umur": 30,
+    "alamat": {
+      "jalan": "Jl. Pahlawan",
+      "kota": "Surabaya",
+      "provinsi": "Jawa Timur"
+    },
+    "hobi": ["Membaca", "Bersepeda"]
+  },
+  {
+    "nama": "Ferdinan Lubis",
+    "umur": 25,
+    "alamat": {
+      "jalan": "Jl. Cipto",
+      "kota": "Jakarta",
+      "provinsi": "DKI Jakarta"
+    },
+    "hobi":["Menulis", "Makan"]
+  },
+  {
+    "nama": "Kevin Brillian",
+    "umur": 23,
+    "alamat": {
+      "jalan": "Jl. Kandang Kawat",
+      "kota": "Palembang",
+      "provinsi": "Sumatera Selatan"
+    },
+    "hobi":["Tobrut", "Colay"]
+  }
+]
+
+
+
